@@ -13,7 +13,7 @@ table.middle {
         }
 
 		#table-2 td{
-			padding: 10px;
+			padding: 1px;
 		}
 
         .center {
@@ -24,9 +24,17 @@ table.middle {
             text-align: right;
         }
 
-#table-3 td{
-			padding: 10px;
+	#table-3 td{
+			padding: 1px;
 		}
+
+.green{
+	background-color: green;
+}
+
+.blue{
+	background-color: blue;
+}
 
         #table-3 img {
             width: 195px;
